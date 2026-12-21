@@ -10,7 +10,7 @@ if (isset($_POST['simpan'])) {
     $jabatan = $_POST['jabatan'];
     $no_hp = $_POST['no_hp'];
 
-    mysqli_query($conn, "INSERT INTO panitia (id_kegiatan, id_divisi, nim, nama_mahasiwa, jabatan, no_hp) VALUES ('$id_kegiatan', '$id_divisi', '$nim', '$nama_mahasiswa', '$jabatan', '$no_hp')");
+    mysqli_query($conn, "INSERT INTO panitia (id_kegiatan, id_divisi, nim, nama_mahasiswa, jabatan, no_hp) VALUES ('$id_kegiatan', '$id_divisi', '$nim', '$nama_mahasiswa', '$jabatan', '$no_hp')");
     header("location:anggota.php");
 }
 
@@ -24,7 +24,7 @@ if (isset($_POST['ubah'])) {
     $jabatan = $_POST['jabatan'];
     $no_hp = $_POST['no_hp'];
 
-    mysqli_query($conn, "UPDATE panitia SET id_kegiatan='$id_kegiatan', id_divisi='$id_divisi', nim='$nim', nama_mahasiwa='$nama_mahasiswa', jabatan='$jabatan', no_hp='$no_hp' WHERE id_panitia='$id_panitia'");
+    mysqli_query($conn, "UPDATE panitia SET id_kegiatan='$id_kegiatan', id_divisi='$id_divisi', nim='$nim', nama_mahasiswa='$nama_mahasiswa', jabatan='$jabatan', no_hp='$no_hp' WHERE id_panitia='$id_panitia'");
     header("location:anggota.php");
 }
 
@@ -127,3 +127,4 @@ if (isset($_GET['edit'])) {
         </tbody>
      </table>
 </body>
+</html>
