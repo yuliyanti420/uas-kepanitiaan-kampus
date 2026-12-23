@@ -1,21 +1,50 @@
+<?php
+include 'koneksi.php';
+
+//menghitung jumlah data dari masing masing tabel
+$jml_divisi = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM divisi"));
+$jml_kegiatan = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM kegiatan"));
+$jml_panitia = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM panitia"));
+?>
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>UAS kepanitian kampus</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-</head>
-<body  class="bg-light">
-    <div class="card shadow-sm">
-        <div class="card-body text-center">
-            <h2 class="mb-3">sistem manajemen kepanitian kampus</h2>
-            <p class="text-muted">Selamat datang di sistem manajemen kepanitian kampus</p>
-            <div class="d-flex justify-content-center gap-3 mt-4">
-                <a href="divisi.php" class="btn btn-primary">kelola data divisi</a>
-                <a href="anggota.php" class="btn btn-primary">kelola data anggota</a>
-                <a href="kegiatan.php" class="btn btn-primary">kelola data kegiatan</a>
+    <head>
+        <meta charset="UTF-8">
+        <title>UAS Kepanitiaan Kampus</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body class="bg-light">
+        <div class="container mt-5">
+            <h1 class="mb-4">Dashboard Kepanitiaan Kampus</h1>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Jumlah Divisi</h5>
+                            <p class="card-text display-4"><?php echo $jml_divisi; ?></p>
+                            <a href="divisi.php" class="btn btn-primary">Kelola Divisi</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Jumlah Kegiatan</h5>
+                            <p class="card-text display-4"><?php echo $jml_kegiatan; ?></p>
+                            <a href="kegiatan.php" class="btn btn-primary">Kelola Kegiatan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Jumlah Anggota Panitia</h5>
+                            <p class="card-text display-4"><?php echo $jml_panitia; ?></p>
+                            <a href="anggota.php" class="btn btn-primary">Kelola Anggota Panitia</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </div>
-</body>
+    </body>
 </html>
