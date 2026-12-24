@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 17 Des 2026 pada 01.21
+-- Waktu pembuatan: 24 Des 2026 pada 05.40
 -- Versi server: 10.4.32-MariaDB
 -- Versi PHP: 8.2.12
 
@@ -33,6 +33,13 @@ CREATE TABLE `divisi` (
   `deskripsi_tugas` text DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
+--
+-- Dumping data untuk tabel `divisi`
+--
+
+INSERT INTO `divisi` (`id_divisi`, `nama_divisi`, `deskripsi_tugas`) VALUES
+(4, 'komsumsi', NULL);
+
 -- --------------------------------------------------------
 
 --
@@ -45,6 +52,13 @@ CREATE TABLE `kegiatan` (
   `tanggal_kegiatan` date NOT NULL,
   `lokasi` varchar(100) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data untuk tabel `kegiatan`
+--
+
+INSERT INTO `kegiatan` (`id_kegiatan`, `nama_kegiatan`, `tanggal_kegiatan`, `lokasi`) VALUES
+(3, 'rapat koordinasi bulanan', '2026-12-22', 'aula kantor');
 
 -- --------------------------------------------------------
 
@@ -61,6 +75,13 @@ CREATE TABLE `panitia` (
   `jabatan` varchar(50) NOT NULL,
   `no_hp` varchar(15) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data untuk tabel `panitia`
+--
+
+INSERT INTO `panitia` (`id_panitia`, `id_kegiatan`, `id_divisi`, `nim`, `nama_mahasiswa`, `jabatan`, `no_hp`) VALUES
+(1, 3, 4, '20251220015', 'yuliyanti', 'anggota', '081230349127');
 
 --
 -- Indexes for dumped tables
@@ -94,19 +115,19 @@ ALTER TABLE `panitia`
 -- AUTO_INCREMENT untuk tabel `divisi`
 --
 ALTER TABLE `divisi`
-  MODIFY `id_divisi` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id_divisi` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT untuk tabel `kegiatan`
 --
 ALTER TABLE `kegiatan`
-  MODIFY `id_kegiatan` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id_kegiatan` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
 
 --
 -- AUTO_INCREMENT untuk tabel `panitia`
 --
 ALTER TABLE `panitia`
-  MODIFY `id_panitia` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id_panitia` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
 
 --
 -- Ketidakleluasaan untuk tabel pelimpahan (Dumped Tables)
