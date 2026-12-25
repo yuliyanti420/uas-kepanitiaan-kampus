@@ -14,6 +14,17 @@ $jml_panitia = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM panitia"));
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     </head>
     <body class="bg-light">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+            <div class="container">
+                <a class="navbar-brand" href="index.php">kepanitiaan kampus</a>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.php">beranda</a>
+                    <a class="nav-link" href="divisi.php">divisi</a>
+                    <a class="nav-link" href="kegiatan.php">kegiatan</a>
+                    <a class="nav-link" href="anggota.php">anggota panitia</a>
+                </div>
+            </div>
+        </nav>
         <div class="container mt-5">
             <h1 class="mb-4">Dashboard Kepanitiaan Kampus</h1>
             <div class="row">
