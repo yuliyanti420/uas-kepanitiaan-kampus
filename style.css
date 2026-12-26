@@ -1,0 +1,31 @@
+/* tema latar belakang lembut */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: 'segoe ui', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* navbar gradasi biru modern */
+.navbar {
+    background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+/* kartu & tabel lebih elegan (sudut membulat & bayangan halus) */
+.card, .table {
+    border: none !important;
+    border-radius: 15px !important;
+    box-shadow: 0 6px 18px rgb(0, 0, 0, 0.08 ) !important;
+    overflow: hidden;
+}
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgb(0, 0, 0, 0.12 ) !important;
+}
+/*tombol membulat modern */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+}
