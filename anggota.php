@@ -48,8 +48,20 @@ if (isset($_GET['edit'])) {
     <meta charset="UTF-8">
     <title>kelola data anggota panitia</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="index.php">kepanitiaan kampus</a>
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.php">beranda</a>
+                <a class="nav-link" href="divisi.php">divisi</a>
+                <a class="nav-link" href="kegiatan.php">kegiatan</a>
+                <a class="nav-link" href="anggota.php">anggota panitia</a>
+            </div>
+        </div>
+    </nav>
     <div class="container mt-5">
          <a href="index.php" class="btn btn-secondary mb-3">Kembali</a>
         <!-- Form tambah & edit anggota panitia -->
@@ -121,10 +133,17 @@ if (isset($_GET['edit'])) {
         <form method="GET" class="d-flex gap-2 mb-3">
             <input type="text" name="cari" class="form-control" placeholder="Cari nama mahasiswa, NIM, kegiatan, atau divisi..." value="<?php echo isset($_GET['cari']) ? htmlspecialchars($_GET['cari']) : ''; ?>">
             <button type="submit" class="btn btn-dark">Cari</button>
+            <button type="button" onclick="window.print()" class="btn btn-success">cetak</button>
             <?php if (isset($_GET['cari']) && $_GET['cari'] != '') { ?>
                 <a href="anggota.php" class="btn btn-outline-secondary">Reset</a>
             <?php } ?>
         </form>
+        <!-- kop judul khusus saat di cetaak (print) -->
+         <div class="d-none d-print-block text-center mb-4">
+            <h3 class="fw-bold mb-1">LAPORAN DATA ANGGOTA KEPANITIAAN KAMPUS</h3>
+            <p class="mb-0">dicetak pada: <?=  date('d-m-Y') ?></p>
+            <hr class="border-dark">
+         </div>  
 
         <!-- Tabel data anggota panitia -->
      <table class="table table-bordered bg-white">
