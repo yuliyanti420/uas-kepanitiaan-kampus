@@ -58,5 +58,8 @@ $jml_panitia = mysqli_num_rows(mysqli_query($conn, "SELECT * FROM panitia"));
                 </div>
             </div>
         </div>
+        <footer class="text-center text-muted mt-5 py-3">
+            <small>&copy; 2026 sistem manajemen kepanitiaan kampus - dibuat oleh <strong>yuliyanti</strong>(tugas UAS pemprograman web)</small>
+        </footer>
     </body>
 </html>
