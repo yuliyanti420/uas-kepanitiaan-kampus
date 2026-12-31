@@ -73,9 +73,9 @@ if (isset($_GET['edit'])) {
               <table class="table table-bordered bg-white">
                 <thead>
                     <tr>
-                        <th>no</th>
-                        <th>nama divisi</th>
-                        <th>aksi</th>
+                        <th>No</th>
+                        <th>Nama Divisi</th>
+                        <th>Aksi</th>
                     </tr>
                 </thead>
                 <tbody>
