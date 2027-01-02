@@ -150,8 +150,8 @@ if (isset($_GET['edit'])) {
         <thead>
             <tr>
                 <th>ID Panitia</th>
-                <th>nama kegiatan</th>
-                <th>nama divisi</th>
+                <th>Nama kegiatan</th>
+                <th>Nama Divisi</th>
                 <th>NIM</th>
                 <th>Nama Mahasiswa</th>
                 <th>Jabatan</th>
