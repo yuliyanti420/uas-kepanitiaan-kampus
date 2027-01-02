@@ -86,11 +86,11 @@ if (isset($_GET['edit'])) {
               <table class="table table-bordered bg-white">
                 <thead>
                     <tr>
-                        <th>no</th>
-                        <th>nama kegiatan</th>
-                        <th>tanggal kegiatan</th>
-                        <th>lokasi</th>
-                        <th>aksi</th>
+                        <th>No</th>
+                        <th>Nama Kegiatan</th>
+                        <th>Tanggal Kegiatan</th>
+                        <th>Lokasi</th>
+                        <th>Aksi</th>
                     </tr>
                 </thead>
                 <tbody>
